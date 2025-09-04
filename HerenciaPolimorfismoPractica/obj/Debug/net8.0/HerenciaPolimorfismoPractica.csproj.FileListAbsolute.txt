@@ -1,0 +1,11 @@
+C:\Users\marco\source\repos\HerenciaPolimorfismoPractica\HerenciaPolimorfismoPractica\bin\Debug\net8.0\HerenciaPolimorfismoPractica.deps.json
+C:\Users\marco\source\repos\HerenciaPolimorfismoPractica\HerenciaPolimorfismoPractica\bin\Debug\net8.0\HerenciaPolimorfismoPractica.dll
+C:\Users\marco\source\repos\HerenciaPolimorfismoPractica\HerenciaPolimorfismoPractica\bin\Debug\net8.0\HerenciaPolimorfismoPractica.pdb
+C:\Users\marco\source\repos\HerenciaPolimorfismoPractica\HerenciaPolimorfismoPractica\obj\Debug\net8.0\HerenciaPolimorfismoPractica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marco\source\repos\HerenciaPolimorfismoPractica\HerenciaPolimorfismoPractica\obj\Debug\net8.0\HerenciaPolimorfismoPractica.AssemblyInfoInputs.cache
+C:\Users\marco\source\repos\HerenciaPolimorfismoPractica\HerenciaPolimorfismoPractica\obj\Debug\net8.0\HerenciaPolimorfismoPractica.AssemblyInfo.cs
+C:\Users\marco\source\repos\HerenciaPolimorfismoPractica\HerenciaPolimorfismoPractica\obj\Debug\net8.0\HerenciaPolimorfismoPractica.csproj.CoreCompileInputs.cache
+C:\Users\marco\source\repos\HerenciaPolimorfismoPractica\HerenciaPolimorfismoPractica\obj\Debug\net8.0\HerenciaPolimorfismoPractica.dll
+C:\Users\marco\source\repos\HerenciaPolimorfismoPractica\HerenciaPolimorfismoPractica\obj\Debug\net8.0\refint\HerenciaPolimorfismoPractica.dll
+C:\Users\marco\source\repos\HerenciaPolimorfismoPractica\HerenciaPolimorfismoPractica\obj\Debug\net8.0\HerenciaPolimorfismoPractica.pdb
+C:\Users\marco\source\repos\HerenciaPolimorfismoPractica\HerenciaPolimorfismoPractica\obj\Debug\net8.0\ref\HerenciaPolimorfismoPractica.dll
